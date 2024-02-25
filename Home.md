@@ -1,1 +1,1 @@
-Welcome to the Radiate-wiki wiki!
+今後このwikiは独自wikiに置き換えられる予定です(仮)

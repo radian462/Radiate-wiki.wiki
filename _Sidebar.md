@@ -4,7 +4,8 @@
 
 <details>
 <summary>便利機能</summary>
-* [[AIチャット]]
+　* [[AIチャット]]
+
 </details>
 
 <details>

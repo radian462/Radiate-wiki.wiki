@@ -7,7 +7,7 @@
 
 * [[AIチャット]]<br>
 * [[翻訳]] <br>
-* [[MathSolver]] <br>　
+* [[MathSolver]]<br>　
 * [[為替]]<br>
 * [[短縮URL]]<br>
 * [[QRコード作成]]<br>

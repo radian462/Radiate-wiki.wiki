@@ -15,11 +15,11 @@
 
 </details>
 
+<details>
+<summary>ネタ機能</summary>
+
 * [[文章改変]]<br>
 * [[特殊チャット]]<br>
 * [[ランダムSCP]]<br>
 
-<details>
-<summary>ネタ機能</summary>
-* 
 </details>

@@ -1,5 +1,6 @@
 # 使い方
-`/shorturl [url] ([veryshort])
+`/shorturl [url] ([veryshort])`
+
 url:URL<br>
 operation:さらに短くするか(省略可)<br>
 

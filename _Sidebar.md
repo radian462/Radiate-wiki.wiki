@@ -5,6 +5,8 @@
 <details>
 <summary>便利機能</summary>
 　* [[AIチャット]]
+　* [[翻訳]]
+　* [[MathSolver]]
 
 </details>
 

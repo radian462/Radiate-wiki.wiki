@@ -5,3 +5,14 @@
 AIと会話ができます
 #[AI指定ワード]は省略可能です
 なお#[AI指定ワード]は大文字小文字が違っていても構いません
+
+AIの名前 | AI指定ワード1 | AI指定ワード2
+-- | -- | --
+Gemini Pro | Gemini | Bard
+Japanese Stable LM Instruct Gamma 7B | Mistral | Gamma
+Qwen-72B | Qwen |  
+GPT-3.5 Turbo | GPT |  
+FireLLaVA-13B | FireLLaVA |  
+Japanese Stable LM Instruct Beta 70B | Llama | Beta
+
+</google-sheets-html-origin>

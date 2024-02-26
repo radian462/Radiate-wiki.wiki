@@ -3,10 +3,12 @@
 **機能説明**
 
 <details>
-<summary>便利機能</summary>
- * [[AIチャット]]<br>
- * [[翻訳]] <br>
- * [[MathSolver]] <br>　
+<summary>便利機能</summary> 
+
+* [[AIチャット]]<br>
+* [[翻訳]] <br>
+* [[MathSolver]] <br>　
+
 </details>
 
 <details>

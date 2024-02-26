@@ -4,10 +4,12 @@
 
 <details>
 <summary>便利機能</summary>
-　* [[AIチャット]]<br>
+
+ * [[AIチャット]]<br>
 　* [[翻訳]] <br>
 　* [[MathSolver]] <br>
 
+　
 </details>
 
 <details>

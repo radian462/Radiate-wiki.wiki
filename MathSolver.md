@@ -41,6 +41,14 @@ operationを平均値にして<br>
 
 </details>
 
+# 演算記号
+
+> [!CAUTION]
+> sin、cos、tan、√は不完全です<br>エラーが発生する可能性があります
+
+<details>
+<summary>演算記号</summary> 
+
   | 記号 | 例 | 答え
 -- | -- | -- | --
 \+ | + | 1+1 | 2
@@ -53,3 +61,6 @@ sin | sin() | sin(30) |  
   |   |   |  
   |   |   |  
 円周率 | pi | pi | 3.141592654
+
+</details>
+

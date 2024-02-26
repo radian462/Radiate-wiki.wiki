@@ -1,4 +1,4 @@
-今後このwikiは独自wikiに置き換えられる予定です(仮)
+今後このwikiは独自wikiに置き換えられる予定です(仮)<br>
 招待は[こちら](https://discord.com/oauth2/authorize?client_id=1173980854507274323&permissions=8&scope=bot)
 
 # 目次

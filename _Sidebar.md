@@ -6,8 +6,8 @@
 <summary>便利機能</summary>
 
  * [[AIチャット]]<br>
-　* [[翻訳]] <br>
-　* [[MathSolver]] <br>
+ * [[翻訳]] <br>
+ * [[MathSolver]] <br>
 
 　
 </details>

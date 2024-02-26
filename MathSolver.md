@@ -14,11 +14,13 @@ operation:演算の種類(省略可)<br>
 <summary>例</summary> 
 
 * 連立方程式の場合<br>
-2x+5y=0,x+y=7
+2x+3y=10,4x-y=6 <br>
+　⇨x=2,y=2
 
 * 平均値の場合<br>
-operationを平均値にして
-3,4,5,6
+operationを平均値にして<br>
+3,4,5,6 <br>
+　⇨4.5
 </details>
 
 # 演算種類

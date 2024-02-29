@@ -3,8 +3,6 @@
 ## 招待は[こちら](https://discord.com/oauth2/authorize?client_id=1173980854507274323&permissions=551903669328&scope=bot)
 
 # 目次
-**機能説明**
-
 <details>
 <summary>便利機能</summary> 
 
@@ -28,6 +26,10 @@
   * [[文字化け]]<br>
   * [[アナグラム]]<br>
   * [[文字コード]]<br>
+
+* [[アイコン編集]]<br>
+  * [[卒業写真]]<br>
+  * [[ロックオン]]<br>
 
 * [[特殊チャット]]<br>
   * [[絵文字チャット]]<br>
